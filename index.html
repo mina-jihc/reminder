@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reminder</title>
+    <style>
+      .container {
+        background-color: aliceblue;
+        width: 500px;
+        padding: 20px;
+        height: 820px;
+        border-radius: 15px;
+      }
+      body {
+        margin: 10;
+        padding: 10;
+        box-sizing: border-box;
+        display: grid;
+        place-content: center;
+        background-color: #bcbcbe;
+      }
+      .bas {
+        display: flex;
+        justify-content: end;
+      }
+      .bas button {
+        color: #1381f0;
+        background-color: aliceblue;
+        cursor: pointer;
+        border: none;
+      }
+      .bas:hover button {
+        opacity: 0.6;
+        font-weight: bold;
+        color: black;
+      }
+      .search {
+        object-fit: cover;
+        overflow: hidden;
+        position: relative;
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .search input {
+        width: 96%;
+        border: none;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: white;
+        color: #8d8c92;
+        font-size: 17px;
+      }
+      .search img {
+        width: 20px;
+        height: 25px;
+        position: absolute;
+        right: 20px;
+        top: 5px;
+      }
+      .main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        gap: 30px;
+        margin-top: 40px;
+      }
+      .box img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+      }
+      .box {
+        background-color: white;
+        border-radius: 20px;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      .box p {
+        color: #9a98a3;
+        font-size: 18px;
+        margin: 0;
+        margin-top: 13px;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+      }
+      .row h1 {
+        margin: 0;
+        color: black;
+      }
+
+      .list h1 {
+        color: black;
+        font-size: 26px;
+      }
+      .reminder {
+        display: flex;
+        background-color: white;
+        justify-content: space-between;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 20px;
+      }
+      .left {
+        color: black;
+        display: flex;
+        font-size: 20px;
+        margin: 0;
+        gap: 10px;
+      }
+      .left p {
+        margin: 0;
+        margin-top: 7px;
+      }
+      .left img {
+        width: 40px;
+        height: 40px;
+      }
+      .right {
+        color: #9a98a3;
+        font-size: 24px;
+        margin: 0;
+        margin-top: 7px;
+        margin-right: 20px;
+        height: 10px;
+      }
+      .bottom {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 100px;
+        padding: 10px;
+      }
+      .left1 {
+        display: flex;
+        color: #1381f0;
+        gap: 10px;
+      }
+      .left1 p {
+        margin: 0;
+        margin-top: 3px;
+        font-size: 22px;
+        font-weight: 500;
+      }
+      .left1 img {
+        width: 30px;
+        height: 30px;
+      }
+      .right1 {
+        color: #1381f0;
+        margin-top: 6px;
+        font-size: 22px;
+        font-weight: 200;
+      }
+      h1 {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 20px;
+      }
+      p {
+        font-size: 15px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="bas"><button>Править</button></div>
+      <div class="search">
+        <input type="text" placeholder="Search" />
+        <img src="microphone-black-shape.png" />
+      </div>
+      <div class="main">
+        <div class="box box1">
+          <div class="row">
+            <img src="december-2.png" />
+            <h1>1</h1>
+          </div>
+          <p style="font-size: 13px">Today</p>
+        </div>
+        <div class="box box2">
+          <div class="row">
+            <img src="calendar.png" />
+            <h1>1</h1>
+          </div>
+          <p style="font-size: 13px">In plans</p>
+        </div>
+        <div class="box box3">
+          <div class="row">
+            <img src="plus.png" />
+            <h1>1</h1>
+          </div>
+          <p style="font-size: 13px">All</p>
+        </div>
+        <div class="box box4">
+          <div class="row">
+            <img src="Screenshot 2025-09-25 093518.png" />
+            <h1>1</h1>
+          </div>
+          <p style="font-size: 13px">With flags</p>
+        </div>
+        <div class="box box5">
+          <div class="row">
+            <img src="check.png" />
+          </div>
+          <p style="font-size: 13px">Finished</p>
+        </div>
+      </div>
+      <div class="list">
+        <h1>My lists</h1>
+        <div class="reminder">
+          <div class="left">
+            <img src="sparkles.png" />
+            <p>Reminders</p>
+          </div>
+          <div class="right">
+            <span
+              style="
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 18px;
+              "
+              >8</span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="left1">
+          <img src="Screenshot 2025-09-24 123342.png" />
+          <p>Reminder</p>
+        </div>
+        <div class="right1">
+          <span>Add</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
